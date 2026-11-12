@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FlowTest xmlns="http://soap.sforce.com/2006/04/metadata">
+    <flowApiName>Flow_for_the_email_to_approval_process</flowApiName>
+    <flowTestFlowVersions>
+        <flowVersionNumber>2</flowVersionNumber>
+    </flowTestFlowVersions>
+    <flowTestFlowVersions>
+        <flowVersionNumber>3</flowVersionNumber>
+    </flowTestFlowVersions>
+    <flowTestFlowVersions>
+        <flowVersionNumber>4</flowVersionNumber>
+    </flowTestFlowVersions>
+    <flowTestFlowVersions>
+        <flowVersionNumber>5</flowVersionNumber>
+    </flowTestFlowVersions>
+    <flowTestFlowVersions>
+        <flowVersionNumber>6</flowVersionNumber>
+    </flowTestFlowVersions>
+    <label>Fleet Manager Email</label>
+    <testPoints>
+        <elementApiName>Start</elementApiName>
+        <isUseMockOutput>false</isUseMockOutput>
+        <parameters>
+            <leftValueReference>$Record</leftValueReference>
+            <type>InputTriggeringRecordInitial</type>
+            <value>
+                <sobjectValue>{&quot;Estimated_Cost__c&quot;:&quot;600&quot;,&quot;Issue_Description__c&quot;:&quot;Engine Issue&quot;,&quot;Issue_Type__c&quot;:&quot;Engine&quot;,&quot;OwnerId&quot;:&quot;005g7000009LBllAAG&quot;,&quot;Reported_By__c&quot;:&quot;a06g700000IiXUMAA3&quot;,&quot;Reported_Date__c&quot;:&quot;2026-09-09&quot;,&quot;Status__c&quot;:&quot;New&quot;,&quot;Vehicle__c&quot;:&quot;a04g7000003GKsHAAW&quot;,&quot;Vendor__c&quot;:&quot;a05g700000AUvntAAD&quot;}</sobjectValue>
+            </value>
+        </parameters>
+        <parameters>
+            <leftValueReference>$Record</leftValueReference>
+            <type>InputTriggeringRecordUpdated</type>
+            <value>
+                <sobjectValue>{&quot;Estimated_Cost__c&quot;:&quot;600&quot;,&quot;Issue_Description__c&quot;:&quot;Engine Issue&quot;,&quot;Issue_Type__c&quot;:&quot;Engine&quot;,&quot;OwnerId&quot;:&quot;005g7000009LBllAAG&quot;,&quot;Reported_By__c&quot;:&quot;a06g700000IiXUMAA3&quot;,&quot;Reported_Date__c&quot;:&quot;2026-09-09&quot;,&quot;Status__c&quot;:&quot;Pending Approval&quot;,&quot;Vehicle__c&quot;:&quot;a04g7000003Him5AAC&quot;,&quot;Vendor__c&quot;:&quot;a05g700000AUvntAAD&quot;}</sobjectValue>
+            </value>
+        </parameters>
+    </testPoints>
+    <testPoints>
+        <assertions>
+            <conditions>
+                <leftValueReference>Send_Email_to_the_Manager</leftValueReference>
+                <operator>EqualTo</operator>
+                <rightValue>
+                    <booleanValue>true</booleanValue>
+                </rightValue>
+            </conditions>
+        </assertions>
+        <elementApiName>Finish</elementApiName>
+        <isUseMockOutput>false</isUseMockOutput>
+    </testPoints>
+    <testType>WithAssertion</testType>
+</FlowTest>

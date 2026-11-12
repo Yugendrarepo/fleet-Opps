@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Service Request</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Service Requests</value>
+    </caseValues>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- Estimated Cost Must Be Positive --></errorMessage>
+        <name>EstimatedEstimated_Cost_Must_Be_Positive</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- High-cost requests (over $2,000) require a vendor with a reliability rating of 3 or higher. --></errorMessage>
+        <name>High_Cost_Requires_Reliable_Vendor</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Reported  Date Cannot Be Future --></errorMessage>
+        <name>Reported_Date_Cannot_Be_Future</name>
+    </validationRules>
+</CustomObjectTranslation>

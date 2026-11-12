@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>High_Cost_Requires_Reliable_Vendor</fullName>
+    <active>true</active>
+    <description>High_Cost_Requires_Reliable_Vendor</description>
+    <errorConditionFormula>Estimated_Cost__c &gt; 2000 &amp;&amp;
+VALUE(TEXT(Vendor__r.Reliability_Rating__c)) &lt; 3</errorConditionFormula>
+    <errorMessage>High-cost requests (over $2,000) require a vendor with a reliability rating of 3 or higher.</errorMessage>
+</ValidationRule>

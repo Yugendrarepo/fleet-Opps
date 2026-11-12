@@ -1,0 +1,131 @@
+# This file is used for Git repositories to specify intentionally untracked files that Git should ignore. 
+# If you are not using git, you can delete this file. For more information see: https://git-scm.com/docs/gitignore
+# For useful gitignore templates see: https://github.com/github/gitignore
+
+# Salesforce cache
+.sf/
+.sfdx/
+.localdevserver/
+deploy-options.json
+
+# LWC VSCode autocomplete
+**/lwc/jsconfig.json
+
+# LWC Jest coverage reports
+coverage/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependency directories
+node_modules/
+
+# ApexPMD cache
+.pmdCache
+
+# Eslint cache
+.eslintcache
+
+# MacOS system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Local environment variables
+.env
+
+# Python Salesforce Functions
+**/__pycache__/
+**/.venv/
+**/venv/
+
+# Full-org retrieval manifest; not part of the portable FleetOps source.
+manifest/package.xml
+
+# Portfolio scope: this project was retrieved from a full Salesforce org.
+# Keep only the custom FleetOps metadata in Git; retain the full export locally.
+force-app/main/default/**
+!force-app/main/default/aiAuthoringBundles/
+!force-app/main/default/aiAuthoringBundles/Fleet_opps/
+!force-app/main/default/aiAuthoringBundles/Fleet_opps/**
+!force-app/main/default/applications/
+!force-app/main/default/applications/Fleet_Ops.app-meta.xml
+!force-app/main/default/approvalProcesses/
+!force-app/main/default/approvalProcesses/Service_Request__c.Service_Request_Approval.approvalProcess-meta.xml
+!force-app/main/default/flexipages/
+!force-app/main/default/flexipages/Fleet_Ops_UtilityBar.flexipage-meta.xml
+!force-app/main/default/flexipages/Vehicle_Record_Page.flexipage-meta.xml
+!force-app/main/default/flexipages/Service_Request_Record_Page.flexipage-meta.xml
+!force-app/main/default/flexipages/Service_Request_Record_Page1.flexipage-meta.xml
+!force-app/main/default/flowDefinitions/
+!force-app/main/default/flowDefinitions/*Fleet*.flowDefinition-meta.xml
+!force-app/main/default/flowDefinitions/Auto_Submit_Service_Request_For_Approval.flowDefinition-meta.xml
+!force-app/main/default/flowDefinitions/Flow_t_report_the_vehicle_issue_in_the_record.flowDefinition-meta.xml
+!force-app/main/default/flows/
+!force-app/main/default/flows/*Fleet*.flow-meta.xml
+!force-app/main/default/flows/Auto_Submit_Service_Request_For_Approval.flow-meta.xml
+!force-app/main/default/flows/Flow_t_report_the_vehicle_issue_in_the_record.flow-meta.xml
+!force-app/main/default/flowtests/
+!force-app/main/default/flowtests/*Fleet*.flowtest-meta.xml
+!force-app/main/default/layouts/
+!force-app/main/default/layouts/Driver__c-Driver Layout.layout-meta.xml
+!force-app/main/default/layouts/Service_Request__c-Service Request Layout.layout-meta.xml
+!force-app/main/default/layouts/Vehicle__c-Vehicle Layout.layout-meta.xml
+!force-app/main/default/layouts/Vehicle_Assignment__c-Vehicle Assignment Layout.layout-meta.xml
+!force-app/main/default/layouts/Vendor__c-Vendor Layout.layout-meta.xml
+!force-app/main/default/layouts/Warranty_Claim__c-Warranty Claim Layout.layout-meta.xml
+!force-app/main/default/permissionsets/
+!force-app/main/default/permissionsets/*fleet*.permissionset-meta.xml
+!force-app/main/default/objects/
+!force-app/main/default/objects/Driver__c/
+!force-app/main/default/objects/Driver__c/**
+!force-app/main/default/objects/Service_Request__c/
+!force-app/main/default/objects/Service_Request__c/**
+!force-app/main/default/objects/Vehicle_Assignment__c/
+!force-app/main/default/objects/Vehicle_Assignment__c/**
+!force-app/main/default/objects/Vehicle__c/
+!force-app/main/default/objects/Vehicle__c/**
+!force-app/main/default/objects/Vendor__c/
+!force-app/main/default/objects/Vendor__c/**
+!force-app/main/default/objects/Warranty_Claim__c/
+!force-app/main/default/objects/Warranty_Claim__c/**
+!force-app/main/default/objectTranslations/
+!force-app/main/default/objectTranslations/Driver__c-en_US/
+!force-app/main/default/objectTranslations/Driver__c-en_US/**
+!force-app/main/default/objectTranslations/Service_Request__c-en_US/
+!force-app/main/default/objectTranslations/Service_Request__c-en_US/**
+!force-app/main/default/objectTranslations/Vehicle_Assignment__c-en_US/
+!force-app/main/default/objectTranslations/Vehicle_Assignment__c-en_US/**
+!force-app/main/default/objectTranslations/Vehicle__c-en_US/
+!force-app/main/default/objectTranslations/Vehicle__c-en_US/**
+!force-app/main/default/objectTranslations/Vendor__c-en_US/
+!force-app/main/default/objectTranslations/Vendor__c-en_US/**
+!force-app/main/default/objectTranslations/Warranty_Claim__c-en_US/
+!force-app/main/default/objectTranslations/Warranty_Claim__c-en_US/**
+!force-app/main/default/queues/
+!force-app/main/default/queues/Fleet_*.queue-meta.xml
+!force-app/main/default/reportTypes/
+!force-app/main/default/reportTypes/Vehicles_with_Service_Requests_with_Warranty_Claims.reportType-meta.xml
+!force-app/main/default/roles/
+!force-app/main/default/roles/Fleet_*.role-meta.xml
+!force-app/main/default/sharingRules/
+!force-app/main/default/sharingRules/Driver__c.sharingRules-meta.xml
+!force-app/main/default/sharingRules/Vehicle__c.sharingRules-meta.xml
+!force-app/main/default/sharingRules/Vendor__c.sharingRules-meta.xml
+!force-app/main/default/tabs/
+!force-app/main/default/tabs/Driver__c.tab-meta.xml
+!force-app/main/default/tabs/Service_Request__c.tab-meta.xml
+!force-app/main/default/tabs/Vehicle_Assignment__c.tab-meta.xml
+!force-app/main/default/tabs/Vehicle__c.tab-meta.xml
+!force-app/main/default/tabs/Vendor__c.tab-meta.xml
+!force-app/main/default/tabs/Warranty_Claim__c.tab-meta.xml
+!force-app/main/default/workflows/
+!force-app/main/default/workflows/Service_Request__c.workflow-meta.xml

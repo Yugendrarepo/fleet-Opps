@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Block_Claim_If_Not_Under_Warranty</fullName>
+    <active>true</active>
+    <description>Block_Claim_If_Not_Under_Warranty</description>
+    <errorConditionFormula>NOT( Service_Request__r.Vehicle__r.Is_Under_Warranty__c )</errorConditionFormula>
+    <errorMessage>This vehicle is not under warranty. This repair should be logged as a standard service, not a warranty claim.</errorMessage>
+</ValidationRule>

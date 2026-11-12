@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Allows custom permissions for Agentforce Agent : Fleet_opps&apos;s agent user : fleet_opps@00dg700000d0a4t1076190901.ext.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Fleet_opps1811160758 Permissions</label>
+    <license>Einstein Agent</license>
+</PermissionSet>

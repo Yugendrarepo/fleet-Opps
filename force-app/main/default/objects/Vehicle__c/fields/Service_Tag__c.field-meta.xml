@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Service_Tag__c</fullName>
+    <description>its a unique 14 char  number created by the org</description>
+    <externalId>false</externalId>
+    <formula>LEFT(Model__c, 3) &amp; Left( Brand__c, 1)&amp; TEXT(YEAR(Purchase_Date__c)) &amp; RIGHT(Id, 5)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Service Tag</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

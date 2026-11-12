@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObjectTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <caseValues>
+        <plural>false</plural>
+        <value>Warranty Claim</value>
+    </caseValues>
+    <caseValues>
+        <plural>true</plural>
+        <value>Warranty Claims</value>
+    </caseValues>
+    <startsWith>Consonant</startsWith>
+    <validationRules>
+        <errorMessage><!-- This vehicle is not under warranty. This repair should be logged as a standard service, not a warranty claim. --></errorMessage>
+        <name>Block_Claim_If_Not_Under_Warranty</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Claim Amount Must Be Positive --></errorMessage>
+        <name>Claim_Amount_Must_Be_Positive</name>
+    </validationRules>
+    <validationRules>
+        <errorMessage><!-- Claim Date Cannot Be Future --></errorMessage>
+        <name>Claim_Date_Cannot_Be_Future</name>
+    </validationRules>
+</CustomObjectTranslation>

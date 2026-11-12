@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>EstimatedEstimated_Cost_Must_Be_Positive</fullName>
+    <active>true</active>
+    <description>Estimated_Cost_Must_Be_Positive</description>
+    <errorConditionFormula>Estimated_Cost__c  &lt;= 0</errorConditionFormula>
+    <errorDisplayField>Estimated_Cost__c</errorDisplayField>
+    <errorMessage>Estimated Cost Must Be Positive</errorMessage>
+</ValidationRule>
